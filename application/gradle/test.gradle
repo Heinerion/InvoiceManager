@@ -12,7 +12,7 @@ dependencies {
 
     // Database
     // https://mvnrepository.com/artifact/com.h2database/h2
-    testImplementation 'com.h2database:h2:2.2.224'
+    testImplementation 'com.h2database:h2:2.5.252'
 
     // Mocking
     testImplementation 'org.easymock:easymock:5.2.0'
