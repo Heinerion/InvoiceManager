@@ -17,7 +17,7 @@ dependencies {
 
     // Theming
     // https://www.formdev.com/flatlaf/
-    implementation 'com.formdev:flatlaf:3.4.1'
+    implementation 'com.formdev:flatlaf:3.8'
 
     // https://mvnrepository.com/artifact/org.freemarker/freemarker
     implementation 'org.freemarker:freemarker:2.3.32'
